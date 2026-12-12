@@ -1,6 +1,6 @@
 [package]
 name = "wzznz"
-version = "1.0.0"
+version = "1.1.0"
 edition = "2021"
 
 [[bin]]
@@ -16,7 +16,10 @@ sevenz-rust = "0.6"
 windows = { version = "0.58", features = [
     "Win32_Foundation",
     "Win32_Devices_DeviceAndDriverInstallation",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Console",
     "Win32_System_Registry",
+    "Win32_System_SystemInformation",
     "Win32_UI_WindowsAndMessaging",
     "Win32_System_Diagnostics_Debug",
     "Win32_System_Threading",
